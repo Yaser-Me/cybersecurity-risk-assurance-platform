@@ -1,0 +1,8 @@
+{
+  "case_id": "DEMO-HANDOVER",
+  "source_type": "synthetic_scenario",
+  "package": "West",
+  "roster_rows": 10,
+  "handover_at": "2026-10-31T18:00+03:00",
+  "reviews": ["2026-10-31T20:00+03:00", "2026-11-01T09:00+03:00"]
+}

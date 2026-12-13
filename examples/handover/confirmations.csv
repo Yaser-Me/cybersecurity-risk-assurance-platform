@@ -1,0 +1,8 @@
+event_id,assignment_id,removed_at,received_at,source_type
+E01,A01,2026-10-31T17:27+03:00,2026-10-31T18:15+03:00,synthetic_scenario
+E02,A02,2026-10-31T17:32+03:00,2026-10-31T18:15+03:00,synthetic_scenario
+E03,A03,2026-10-31T17:43+03:00,2026-10-31T18:15+03:00,synthetic_scenario
+E04,A04,2026-10-31T17:47+03:00,2026-10-31T18:15+03:00,synthetic_scenario
+E05,A05,2026-10-31T15:00+00:00,2026-10-31T18:15+03:00,synthetic_scenario
+E06,A06,2026-10-31T18:42+03:00,2026-10-31T19:10+03:00,synthetic_scenario
+E07,A07,2026-10-31T17:57+03:00,2026-10-31T20:34+03:00,synthetic_scenario

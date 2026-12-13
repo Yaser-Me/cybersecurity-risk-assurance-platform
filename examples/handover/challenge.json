@@ -1,0 +1,18 @@
+{
+  "exercise": "What would change the 09:00 decision?",
+  "source_type": "synthetic_scenario",
+  "ticket_revision": {
+    "ticket_id": "T08",
+    "previous_assignment": "A03",
+    "revised_assignment": "A08",
+    "received_at": "2026-11-01T11:00+03:00"
+  },
+  "extra_confirmation": {
+    "event_id": "E08",
+    "assignment_id": "A08",
+    "removed_at": "2026-10-31T17:59+03:00",
+    "received_at": "2026-11-01T13:00+03:00",
+    "source_type": "synthetic_scenario"
+  },
+  "escalate_by": "2026-11-01T12:00+03:00"
+}

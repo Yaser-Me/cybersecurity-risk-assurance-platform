@@ -1,0 +1,11 @@
+assignment_id,worker_id,package,record_set,end_at,extension_id,approved_at,new_end_at,source_type
+A01,W01,West,Jobs,2026-10-31T18:00+03:00,,,,synthetic_scenario
+A02,W02,West,Drawings,2026-10-31T18:00+03:00,,,,synthetic_scenario
+A03,W03,West,Jobs,2026-10-31T18:00+03:00,,,,synthetic_scenario
+A04,W04,West,Jobs,2026-10-31T18:00+03:00,,,,synthetic_scenario
+A05,W05,West,Drawings,2026-10-31T18:00+03:00,,,,synthetic_scenario
+A06,W06,West,Drawings,2026-10-31T18:00+03:00,,,,synthetic_scenario
+A07,W07,West,Jobs,2026-10-31T18:00+03:00,,,,synthetic_scenario
+A08,W08,West,Drawings,2026-10-31T18:00+03:00,,,,synthetic_scenario
+A09,W09,West,Jobs,2026-10-31T18:00+03:00,EX01,2026-10-31T12:00+03:00,2026-11-02T18:00+03:00,synthetic_scenario
+A10,W06,East,Jobs,2026-12-01T18:00+03:00,,,,synthetic_scenario

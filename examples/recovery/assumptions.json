@@ -1,0 +1,13 @@
+{
+  "case_id": "DEMO-DISPATCH",
+  "source_type": "synthetic_scenario",
+  "unit": "minutes",
+  "rto": 240,
+  "maximum_tolerable_disruption": 480,
+  "rpo": 30,
+  "identity_ready": 90,
+  "backup_ready": 60,
+  "work_orders_restore": 90,
+  "drawings_restore": 60,
+  "dispatch_validation": 30
+}

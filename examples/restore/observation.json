@@ -1,0 +1,49 @@
+{
+  "purpose": "local_rehearsal",
+  "procedure": "R1",
+  "powershell": "7.7.0",
+  "before": {
+    "run": "16260f08c137423d8e65086a7b272e3f",
+    "items": [
+      {
+        "name": "handover-decision.pdf",
+        "bytes": 4133,
+        "sha256": "2d7ff9f5100252ae06abae25cc3cae49a4bfa4b5cd7b08f57109b281c737ae6d"
+      },
+      {
+        "name": "dispatch-decision.pdf",
+        "bytes": 4299,
+        "sha256": "aff8e63003cf4aac7caf5aaa481260ab60da9316203a0c8b675f933d0fd8b984"
+      },
+      {
+        "name": "render_brief.py",
+        "bytes": 11692,
+        "sha256": "0b1b9dc17449c5d8620e31561a83b13243c0f7a0b6a148786da9740a8ab53960"
+      }
+    ],
+    "at": "2026-12-12T10:34:53.9152567+00:00"
+  },
+  "archived_at": "2026-12-12T10:34:54.1270803+00:00",
+  "archive_sha256": "952a9306a5ecf0fa03c72ec466c59dc13199d2a51fb443f4666ec8a47cf6de9d",
+  "after": {
+    "run": "16260f08c137423d8e65086a7b272e3f",
+    "items": [
+      {
+        "name": "dispatch-decision.pdf",
+        "bytes": 4299,
+        "sha256": "aff8e63003cf4aac7caf5aaa481260ab60da9316203a0c8b675f933d0fd8b984"
+      },
+      {
+        "name": "handover-decision.pdf",
+        "bytes": 4133,
+        "sha256": "2d7ff9f5100252ae06abae25cc3cae49a4bfa4b5cd7b08f57109b281c737ae6d"
+      },
+      {
+        "name": "render_brief.py",
+        "bytes": 11692,
+        "sha256": "0b1b9dc17449c5d8620e31561a83b13243c0f7a0b6a148786da9740a8ab53960"
+      }
+    ],
+    "at": "2026-12-12T10:34:54.2123473+00:00"
+  }
+}

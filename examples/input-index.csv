@@ -1,0 +1,8 @@
+input_id,case_id,path,source_type,purpose,role_in_decision,limitation,sha256
+IN01,DEMO-HANDOVER,handover/scope.json,synthetic_scenario,demonstration,Population total and review times,Assumed total without external confirmation,a665f9512a5845c16220e33b755902b83cec234b846061658fd4f73356e4f830
+IN02,DEMO-HANDOVER,handover/assignments.csv,synthetic_scenario,demonstration,"Assignment scope, extensions and deadline",Approval authority is assumed,d3c1f63f5d25d29492ca76ceba559f86c7e0d55f8a12872e6e7fad068239ad8f
+IN03,DEMO-HANDOVER,handover/tickets.csv,synthetic_scenario,demonstration,Original supplier statement,One closed ticket need not represent one ended assignment,b889bd5c671b4e561c971aab2f43aafd251b66856a8afa0c210a2e817d8ef703
+IN04,DEMO-HANDOVER,handover/confirmations.csv,synthetic_scenario,demonstration,Removal and evidence receipt times,A missing row cannot establish continued access,4e60a89541db1bab32ef88e04148b98feb317015e446f45030883087e1156026
+IN05,DEMO-HANDOVER,handover/challenge.json,synthetic_scenario,demonstration,Separate what-if packet,Never include in the two frozen reviews,1f9189eef706499433f278d71836bada245f54408ae744fc6fc95afc5558abfd
+IN06,DEMO-DISPATCH,recovery/assumptions.json,synthetic_scenario,demonstration,Planning assumptions in minutes,No observation of actual recovery or data loss,e566b7c954ca4cd5951777858382601bd5d2911b67d25b2beb983212f35ca51c
+IN07,DEMO-HANDOVER,handover/rights.csv,synthetic_scenario,demonstration,Additional permission review after the frozen report,Limited to two stated read permissions at a single instant,58024936ac40a1acf7aebe669cb67f9fca7d3653638623efcb129933caf8bff4

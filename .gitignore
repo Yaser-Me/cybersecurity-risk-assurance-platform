@@ -1,0 +1,33 @@
+# Keep working material outside public releases.
+/tmp/
+/private/
+/raw/
+/exports/
+/dist/
+/records/
+/registers/
+/workpapers/
+/runs/
+/evidence/
+/reports/
+# Owner workspace. Review the public file list before publishing.
+/AGENTS.md
+/.github/ISSUE_TEMPLATE/
+/.github/pull_request_template.md
+/docs/DATA_CONTRACT.md
+/docs/OPERATIONS.md
+/docs/PROJECT_BLUEPRINT.md
+/planning/*
+!/planning/assets.csv
+/templates/
+/tools/check_plan.py
+# Personal workbooks, release notes and review records.
+/outputs/
+*.local
+.env
+.env.*
+__pycache__/
+*.py[cod]
+.venv/
+Thumbs.db
+.DS_Store

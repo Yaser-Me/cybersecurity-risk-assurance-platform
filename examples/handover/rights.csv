@@ -1,0 +1,6 @@
+record_id,kind,worker_id,package,record_set,permission,effective_at,received_at,state,basis,source_type
+R1,authorization,W06,East,Jobs,read,2026-10-31T18:00+03:00,2026-11-01T09:12+03:00,approved,Owner scope schedule at handover for A10 through its roster end,synthetic_scenario
+R2,authorization,W06,West,Drawings,read,2026-10-31T18:00+03:00,2026-11-01T09:12+03:00,ended,Owner scope schedule at handover for A06 with no new authority through 18:50,synthetic_scenario
+R3,direct_role,W06,West,Drawings,read,2026-10-31T18:42+03:00,2026-11-01T09:18+03:00,removed,Provider disputes exposure beyond E06 and provides its assignment-specific close record,synthetic_scenario
+R4,effective_right,W06,West,Drawings,read,2026-10-31T18:50+03:00,2026-11-01T09:25+03:00,allowed,Service owner point-in-time entitlement return including inherited rights,synthetic_scenario
+R5,effective_right,W06,East,Jobs,read,2026-10-31T18:50+03:00,2026-11-01T09:25+03:00,allowed,Service owner point-in-time entitlement return including inherited rights,synthetic_scenario

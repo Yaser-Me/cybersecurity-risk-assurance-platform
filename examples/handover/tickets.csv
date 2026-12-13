@@ -1,0 +1,9 @@
+ticket_id,assignment_id,closed_at,source_type
+T01,A01,2026-10-31T17:32+03:00,synthetic_scenario
+T02,A02,2026-10-31T17:40+03:00,synthetic_scenario
+T03,A03,2026-10-31T17:50+03:00,synthetic_scenario
+T04,A04,2026-10-31T17:54+03:00,synthetic_scenario
+T05,A05,2026-10-31T18:05+03:00,synthetic_scenario
+T06,A06,2026-10-31T17:58+03:00,synthetic_scenario
+T07,A07,2026-10-31T18:06+03:00,synthetic_scenario
+T08,A03,2026-10-31T17:53+03:00,synthetic_scenario

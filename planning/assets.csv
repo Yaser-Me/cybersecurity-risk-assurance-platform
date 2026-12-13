@@ -1,0 +1,21 @@
+asset_id,service_id,asset,asset_type,owner_role,classification,criticality,source_type
+AS01,S1,Directory service,application,Identity lead,restricted,critical,synthetic_scenario
+AS02,S1,Identity host,server,Platform lead,restricted,critical,synthetic_scenario
+AS03,S1,Assignment and approval register,data,Identity lead,confidential,high,synthetic_scenario
+AS04,S1,Identity administration workstation,endpoint,Identity lead,restricted,high,synthetic_scenario
+AS05,S2,Dispatch application,application,Dispatch lead,confidential,critical,synthetic_scenario
+AS06,S2,Work order ledger,data,Dispatch lead,restricted,critical,synthetic_scenario
+AS07,S2,Dispatch terminal,endpoint,Dispatch lead,confidential,high,synthetic_scenario
+AS08,S2,Crew and contractor schedule,data,Planning lead,confidential,high,synthetic_scenario
+AS09,S3,Drawing repository,application,Engineering lead,restricted,critical,synthetic_scenario
+AS10,S3,Approved drawing set,data,Engineering lead,restricted,critical,synthetic_scenario
+AS11,S3,Revision register,data,Document controller,confidential,critical,synthetic_scenario
+AS12,S3,Drawing review workstation,endpoint,Document controller,confidential,high,synthetic_scenario
+AS13,S4,Simulated operations display,simulated_ot,Operations lead,internal,high,synthetic_scenario
+AS14,S4,Simulated historian,simulated_ot,Operations lead,confidential,high,synthetic_scenario
+AS15,S4,Simulated shift summary,data,Duty coordinator,confidential,high,synthetic_scenario
+AS16,S4,Monthly trend archive,data,Planning lead,internal,moderate,synthetic_scenario
+AS17,S5,Recovery catalog,data,Continuity lead,restricted,critical,synthetic_scenario
+AS18,S5,Restore coordinator,server,Platform lead,restricted,critical,synthetic_scenario
+AS19,S5,Recovery copy set,backup,Continuity lead,restricted,critical,synthetic_scenario
+AS20,S5,Rehearsal records,data,Continuity lead,confidential,moderate,synthetic_scenario

@@ -1,7 +1,9 @@
 * text=auto
+.gitattributes text eol=lf
+.gitignore text eol=lf
 *.csv text eol=lf
 *.json text eol=lf
-examples/restore/observation.json -text
+examples/restore/observation.json -text whitespace=cr-at-eol
 *.ps1 text eol=lf
 *.md text eol=lf
 *.py text eol=lf

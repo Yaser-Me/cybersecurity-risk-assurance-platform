@@ -13,9 +13,9 @@ This branch starts at 09:00 and addresses A08. It runs independently of the W06 
 | 12:00 | The escalation time agreed for DEMO-A01 has arrived. The service confirmation remains outstanding. | Escalate A08 to the service owner. Ask for a bounded decision on the unresolved entitlement and the next check time. Do not report that continued access has been established. |
 | 13:00 | Hypothetical E08 records removal at 17:59 on 31 October. Assuming acceptance of the record, seven removals were timely and A06 was late. | Update the owner. Resolve the missing-evidence question for A08 subject to review. Retain the noon escalation and the A06 exception. |
 
-## What I would send at 13:00
+## Draft update to procurement at 13:00
 
-> The revised report covers all eight West assignments. The service record received at 13:00 places A08 within the deadline. A06 remains 42 minutes late. Please amend the handover statement to record that exception and confirm who will investigate its cause by noon tomorrow. I recommend keeping the corrective action open until we can test the revised process.
+> The revised report covers all eight West assignments. The service record received at 13:00 places A08 within the deadline. A06 remains 42 minutes late. Please amend the handover statement to record that exception and confirm who will investigate its cause by noon tomorrow. Keep the corrective action open until the revised process has been tested.
 
 ## Which records can close?
 
@@ -32,4 +32,4 @@ A decision approving continued maintenance under a documented exception would re
 
 Run `python examples/handover/follow_up.py`. The [calculation](follow_up.py) applies the [hypothetical submissions](challenge.json) to in-memory copies. The revised ticket is assumed usable for arithmetic. Authenticity and release decisions remain human judgments.
 
-Before opening the [tests](test_follow_up.py), predict the outcome if the A08 removal happened at 18:01 instead of 17:59. Explain separately what would change in the supplier report, the service result and the escalation log. The original [working rows](results.md) must stay intact.
+The [tests](test_follow_up.py) separate corrected ticket coverage from service evidence. A removal at 18:01 instead of 17:59 would make A08 late. Ticket coverage and the noon escalation would stay unchanged. The [original results](results.md) remain available for comparison.

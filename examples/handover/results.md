@@ -1,6 +1,6 @@
 # Handover reconciliation
 
-Synthetic scenario · Administrative records only · No release credit
+Synthetic records · Removal timing only · Effective permissions reviewed separately
 
 Package **West**. Handover at 2026-10-31T18:00+03:00. Times below use the offset of the handover.
 

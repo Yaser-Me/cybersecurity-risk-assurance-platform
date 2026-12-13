@@ -31,4 +31,4 @@ python -B examples/restore/compare.py $record
 
 Compare the restored files to the originals using a separate binary comparison. Preserve the run and investigate discrepancies before relying on a copy. Do not replace the published observation with a new run.
 
-**Status** · C51 is a proposed check. This operator-run rehearsal earns zero reviewed lab assessments. An approved, isolated lab scope, frozen procedure, verified [mapping](../../docs/RESEARCH.md) and a distinct human reviewer are still required.
+**Assessment limit** · This run checks one copy of three files. A formal assessment of restoration integrity would need an approved lab scope, a procedure agreed in advance, a verified [control reference](../../docs/RESEARCH.md) and a second person to repeat the comparison.

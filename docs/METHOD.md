@@ -4,7 +4,7 @@
 
 ## How this works in practice
 
-Start with the [contractor handover](../examples/handover/README.md). The **ticket** answers how much administrative work was marked complete. The **assignment** answers which obligation had to end. The **service confirmation** answers when it ended. Evidence received tomorrow may change what can be concluded tomorrow. Preserve today's review as it was. For the [dispatch decision](../examples/recovery/README.md), distinguish response to the request, the first usable transaction and clearance of the accumulated backlog.
+Start with the [contractor handover](../examples/handover/README.md). The **ticket** answers how much administrative work was marked complete. The **assignment** answers which obligation had to end. The **service confirmation** records when the direct assignment was removed. Only a separate permissions check can show what the worker could still access at a given time. Evidence received tomorrow may change what can be concluded tomorrow. Preserve today's review as it was. For the [dispatch decision](../examples/recovery/README.md), distinguish response to the request, the first usable transaction and clearance of the accumulated backlog.
 
 ## 1. Define the population before the test
 
@@ -71,4 +71,4 @@ Check RTO ≤ MTPD. If they are equal, challenge the absence of catch-up margin.
 
 Preserve the first position, source versions and cutoff. Quote the strongest contrary fact fairly. Acknowledge any correction, identify which decisions still stand, name the owner of the next action and explain what would permit closure. Show the difference between when an event happened and when the reviewer learned about it.
 
-The [dispatch addendum](../examples/transfer/decision.md) applies this sequence to a supplier dispute. The [restore rehearsal](../examples/restore/README.md) separates a recorded technical observation from an assessment of business recovery. These are different types of evidence. Neither earns assessment credit without the required approvals.
+The [handover addendum](../examples/transfer/decision.md) applies this sequence to a supplier dispute. The [restore rehearsal](../examples/restore/README.md) separates a recorded technical observation from an assessment of business recovery. Both examples still require separate evidence and human review before any formal control conclusion.

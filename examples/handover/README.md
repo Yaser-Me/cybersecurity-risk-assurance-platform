@@ -1,16 +1,16 @@
-# Can the contract owner sign off on the handover?
+# Contractor access at handover
 
-**Recommendation · Withhold assurance sign-off on the outgoing supplier's access report.** Ask for the missing assignment record and investigate the late removal. Keep separately approved work on the East package in scope for its own review. The report alone gives no reason to halt every maintenance job.
+**Hold sign-off on the supplier’s access report.** Eight closed tickets covered seven assignments. One removal was 42 minutes late and one was unconfirmed. A later check found that one worker still had permission to read West drawings. Investigate that permission without disrupting separately approved work on East.
 
 [Decision brief](../../output/pdf/handover-decision.pdf) · [Reconciliation by assignment](results.md) · [Reproduce the calculation](reconcile.py)
 
-All organizations, records, deadlines and events in this exercise are fictional. The two original reviews use administrative records. A separate supplement compares two effective permissions. Neither source establishes use of an entitlement or access to a drawing.
+The records are fictional. The 09:00 brief covers removal timing. The 09:30 update compares two permissions for one worker. No record shows that the worker opened a drawing.
 
-## Review file DEMO-HANDOVER
+## What the supplier reported
 
-A facilities services firm is transferring its West maintenance package to a new contractor. Both packages use the firm's work-order and drawing services. The outgoing supplier says it closed all eight exit tickets. Procurement asks whether that proves every West assignment ended on time. The same technician can have a second, separately authorized assignment.
+The outgoing supplier closed all eight exit tickets. Procurement needs to know whether every West assignment ended on time. A technician can work on both West and East, with different permissions and end dates.
 
-**[Internal criterion HR-01](procedure.md)** · For every West assignment due at handover, the owner needs a matching removal confirmation showing that the assignment ended by its approved deadline. The cutoff is 31 October 2026 at 18:00 UTC+03. A pre-authorized extension delays the deadline. Ticket closure measures administrative progress. Timeliness is assessed using the recorded removal event. This deadline is a scenario choice.
+**[Draft procedure HR-01](procedure.md)** · For each West assignment due on 31 October 2026 at 18:00 UTC+03, compare the removal event with the approved deadline. A previously approved extension changes when that assignment is due.
 
 | Record | Role in the test | Reliability limit |
 | --- | --- | --- |
@@ -19,7 +19,7 @@ A facilities services firm is transferring its West maintenance package to a new
 | [Supplier tickets](tickets.csv) | Compare closed tickets with distinct assignment IDs. | T03 and T08 both refer to A03. No ticket refers to A08. |
 | [Service-owner confirmations](confirmations.csv) | Compare removal time with the deadline. Use only records received by each review. | The supplied history says nothing about unrecorded events or later reinstatement. |
 
-**Population** · Review all 10 roster rows. Eight West assignments are due. Assignments are the unit of analysis because W06 has different responsibilities under A06 and A10. A person-level join would conflate them. One input uses UTC to test the boundary against the local clock.
+**Population** · Review all 10 roster rows. Eight West assignments are due. Assignments are the unit of analysis because W06 has different responsibilities under A06 and A10. A person-level join would conflate them. Convert the UTC record to local time before comparing it with the deadline.
 
 ## What changed between reviews
 
@@ -30,9 +30,9 @@ A facilities services firm is transferring its West maintenance package to a new
 
 A05 meets the deadline exactly. A06 was marked closed at 17:58, but E06 records removal at 18:42. The delay is 42 minutes. A08 remains **unknown**. A missing record cannot establish continued access. The late arrival of E07 corrects the available evidence. It does not represent remediation.
 
-## Supplement · Supplier disputes the finding
+## The supplier disputes continued access
 
-**1 November, 09:30 UTC+03 · A separate question after the 09:00 report.** The provider supplies an assignment-specific close record and disputes any exposure after 18:42. The service owner supplies a point-in-time permissions return. Use the [five additional records](rights.csv) only in this review. They cover W06 and two permissions. The [original report](results.md) stays frozen.
+**1 November, 09:30 UTC+03.** The supplier provided a record of direct role removal at 18:42 and disputed any exposure after that time. The service owner provided a snapshot of effective permissions at 18:50. The [five additional records](rights.csv) arrived after the [09:00 report](results.md).
 
 | Question | Evidence and comparison | Bounded conclusion |
 | --- | --- | --- |
@@ -51,8 +51,8 @@ A05 meets the deadline exactly. A06 was marked closed at 17:58, but E06 records 
 
 | Reference | Working conclusion |
 | --- | --- |
-| DEMO-C17 | The timing criterion is contradicted by A06. The later supplement shows that a direct removal can coexist with a remaining permission. The proposed procedure is a design draft. R3 supports one implementation event. R4 contradicts effective restriction at one instant. The [C17 candidate](../../docs/SCOPE.md) still requires separate lab evidence for release credit. |
-| DEMO-F01 | The supplier's close count could hide a late removal and an omitted assignment. The duplicate link explains the count discrepancy. The reason for A06's delay is unknown. |
+| DEMO-C17 | A06 missed the deadline. The draft procedure describes the design. R3 confirms the direct removal. R4 shows that permission remained at 18:50. A [formal assessment](../../docs/SCOPE.md) would require separate, authorized evidence. |
+| DEMO-F01 | Two tickets referred to the same assignment. A08 had no ticket. The cause of the A06 delay is unknown. |
 | DEMO-R01 | A drawing entitlement outlasting the assignment could expose client records or create uncertainty over who may handle revisions. An illustrative rating of 3 × 4 = 12 assumes recurring handovers and material client impact. No misuse or loss was observed. |
 | DEMO-D01 | Propose mitigation. Keep inherent and residual scores at 12 pending reliable evidence of a reduction. If the transfer is exceptional, likelihood 2 gives 8. The unresolved handover still needs a decision. |
 | DEMO-A01 | Contract administrator to reconcile A03 and A08 with the supplier by 1 Nov at noon. Obtain the missing record or escalate the uncertainty to the service owner at the deadline. |
@@ -79,4 +79,4 @@ For either option, retain the deadline check. An exception file alone could omit
 
 From the project root, run `python examples/handover/reconcile.py --check`. Remove the flag to print the two snapshots. For manual review, match the assignment IDs first, then compare time offsets, then read the [published rows](results.md). An extended assignment must have a later follow-up outside this frozen population.
 
-The calculation assumes one frozen roster, one initial ticket submission and at most one authoritative confirmation per assignment. It rejects conflicting confirmations, unknown links and inconsistent scope. Later evidence changes the conclusion available at that review only. These records are examples, excluded from every release total. The [research notes](../../docs/RESEARCH.md) explain the related control references.
+The calculation assumes one frozen roster, one initial ticket submission and at most one authoritative confirmation per assignment. It rejects conflicting confirmations, unknown links and inconsistent scope. Later evidence changes the conclusion available at that review only. The [research notes](../../docs/RESEARCH.md) explain the related control references.

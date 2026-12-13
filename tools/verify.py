@@ -59,7 +59,7 @@ def main():
                         "-s", str(folder)], cwd=ROOT, check=True)
     for job in (["examples/handover/reconcile.py", "--check"], ["examples/restore/compare.py"]):
         subprocess.run([sys.executable, "-B", *job], cwd=ROOT, check=True)
-    print("Reproduction only. No assessment, review or release credit awarded.")
+    print("These checks reproduce the examples. Control effectiveness still requires separate evidence and review.")
 
 
 if __name__ == "__main__":

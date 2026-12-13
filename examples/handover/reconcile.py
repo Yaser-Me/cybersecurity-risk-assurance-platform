@@ -127,7 +127,7 @@ def reconcile(scope, tables, review):
 
 def report(scope, tables):
     sections = ["# Handover reconciliation", "",
-                "Synthetic scenario · Administrative records only · No release credit", "",
+                "Synthetic records · Removal timing only · Effective permissions reviewed separately", "",
                 f"Package **{scope['package']}**. Handover at {scope['handover_at']}. "
                 "Times below use the offset of the handover.", "",
                 "[Read the decision and limitations](README.md)."]

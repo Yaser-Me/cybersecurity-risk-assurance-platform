@@ -1,6 +1,10 @@
-# Service boundaries and evidence
+# Scope and contributions
 
-**Fictional industrial and facilities maintenance provider · Independent study**
+**Independent study of a fictional industrial maintenance provider**
+
+Yaser made the [work-order handover recommendation](../examples/transfer/decision.md). He challenged the matching totals, revised his view when the supplier produced new evidence and changed the reporting deadline when the same supervisor had two urgent tasks. Codex created the scenario and challenges, edited the briefs and implemented the calculations and tests. Independent human review is pending.
+
+## Business context
 
 The firm runs maintenance services under a multi-year framework. One subcontractor is handing the West work package to another. A technician may continue work on East, so the contract owner needs evidence at assignment level. Dispatch still needs valid work orders and the current drawings throughout the change.
 
@@ -39,17 +43,15 @@ The [20-asset inventory](../planning/assets.csv) is a draft scenario. Each asset
 - The enterprise, people in business roles, policies and operating records are fictional. Mark them `synthetic_scenario`. A simulated interview can explain a process. It cannot establish how a real organization operates.
 - Only sanitized, already collected records from an authorized isolated lab qualify as `lab_observation`. Document permission, scope, period and exclusions separately. A lab can illustrate a mechanism. Its results do not transfer to the fictional business or any external environment.
 - S4 uses scenario documents and discussion only. No discovery, production access, active testing of external systems, handling of credentials or interaction with industrial equipment is in scope.
-- Keep originals and identifying information outside the public tree. Release only reviewed derivatives and source locators. Avoid publishing licensed documents. No outside contact, publication, or representation of a certification engagement is part of this plan.
+- The public files include fictional records, a bounded file comparison and its reproduction steps. Private working files and licensed text are excluded. No client engagement, supplier contact, regulatory finding or certification is claimed.
 
 ## Scope of the published work
 
-| Question | Scope | Evidence ceiling |
+| Question | Scope | What the evidence supports |
 | --- | --- | --- |
 | C17 · Did ending assignments have timely removal records? | Eight due assignments on West, two review times. The later rights comparison covers two permissions for W06 only. | A recorded event and an effective permission are different observations. No activity is inferred. |
 | H08 · Can the contract manager accept the open-order transfer? | Two six-row lists, a subsequent change history and a disputed receipt. | The lead's instruction is a simulation. No executed transfer or crew outcome is claimed. |
 | C55 · Can the proposed dispatch sequence fit four hours? | One recovery path under two staffing assumptions. | Planning feasibility only. No observed service recovery. |
-| C51 · Was a restored file set identical to the source? | One real local archive of two project briefs and their renderer, isolated from all enterprise systems. | A preliminary file-level exercise. No operating-effectiveness or lab assessment credit. |
+| C51 · Was a restored file set identical to the source? | One real local archive of two project briefs and their renderer, isolated from all enterprise systems. | One file-level observation. Sustained operation and recovery of a business service remain untested. |
 
-## Attribution
-
-Yaser provided the initial transfer judgment, the response to the supplier challenge and the final resource decision. Codex prepared the fictional evidence, asked the follow-up questions, edited the work sample and implemented the supporting calculations and tests. This attribution describes the available contributions. Independent human review and formal assessment of standards applicability remain outstanding. This portfolio makes no certification claim.
+The [source notes](RESEARCH.md) distinguish possible control references from requirements that actually apply. Applicability remains subject to human review.

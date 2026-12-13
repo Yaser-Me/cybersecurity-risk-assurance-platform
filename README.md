@@ -1,20 +1,25 @@
-# Industrial cybersecurity risk and assurance
+# Industrial cybersecurity assurance
 
-A fictional maintenance provider is changing contractors. Can it sign off on outgoing access and still dispatch the next shift if its systems go down?
+**Independent case study by Yaser** · A fictional maintenance firm needs to transfer priority jobs and end contractor access without interrupting dispatch.
 
-| Decision brief | What the evidence shows | Recommendation |
-| --- | --- | --- |
-| [Contractor access](output/pdf/handover-decision.pdf) | Eight closed tickets covered **seven of eight** assignments. One removal event was 42 minutes late. | Hold sign-off. [Check effective permissions](examples/handover/README.md) separately. |
-| [Dispatch recovery](output/pdf/dispatch-decision.pdf) | A shared specialist pushed modeled recovery to **4 h 30 min** against a four-hour target. | Rehearse a one-hour staffing overlap. [The model](examples/recovery/README.md) estimates 3 h 30 min. |
+## My handover decision
 
-## My role in the supplier dispute
+**Hold sign-off and call the crew first.** Both suppliers listed six jobs. I withdrew my concern about order 812 when the job history showed that 851 replaced it. A seventh job reopened a minute after the incoming team acknowledged the list. I found no receipt for that change.
 
-[Read the one-page addendum](output/pdf/transfer-addendum.pdf) or [follow the evidence](examples/transfer/decision.md). I withdrew the concern about order 812 when the supplier’s explanation was confirmed. I kept sign-off on hold because receipt of order 817 was still unconfirmed. I also declined the shared-access request and put the crew call ahead of the report.
+I recommended declining a four-hour access request that allowed edits across both work packages. With a crew reportedly following the old list, I withdrew the 06:42 report deadline so the supervisor could call them first.
 
-## Reproduce the work
+[One-page brief](output/pdf/transfer-addendum.pdf) · [What changed and why](examples/transfer/decision.md)
 
-Run `python -B tools/verify.py` from the project root with Python 3.10+. The checks work offline. [Trace the eight assignments](examples/handover/results.md) or [replay a local file-integrity check](examples/restore/README.md).
+## Two case studies
 
-[Scope and contributions](docs/SCOPE.md) · [Assessment method](docs/METHOD.md) · [Reference limits](docs/RESEARCH.md) · [Milestones](https://github.com/Yaser-Me/cybersecurity-risk-assurance-platform/milestones)
+**[Contractor access](output/pdf/handover-decision.pdf)** · Eight closed tickets covered **seven of eight** assignments. One role was removed 42 minutes late. Eight minutes later, a [permissions check](examples/handover/README.md) showed the worker could still read drawings. Investigate that access while preserving separately approved work.
 
-Independent case study using synthetic service records and an actual local file rehearsal. Independent human review is pending.
+**[Dispatch recovery](output/pdf/dispatch-decision.pdf)** · One specialist would miss the four-hour target by **30 minutes**. A second specialist for one hour brings [modeled recovery](examples/recovery/README.md) to 3 h 30 min. Test that overlap before committing to permanent staffing.
+
+## Reproduce the results
+
+Run `python -B tools/verify.py` from the repository root with Python 3.10+. It runs 39 tests offline, reproduces the [assignment results](examples/handover/results.md) and checks the [restore evidence](examples/restore/README.md).
+
+Three real project files matched after a local restore. The business records and recovery times are simulated. Independent human review is pending.
+
+[Scope and contributions](docs/SCOPE.md) · [Method](docs/METHOD.md) · [Sources](docs/RESEARCH.md) · [Milestones](https://github.com/Yaser-Me/cybersecurity-risk-assurance-platform/milestones)
